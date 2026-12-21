@@ -1204,53 +1204,16 @@ document.addEventListener("DOMContentLoaded", async ()=>{
 <header class="top">
 <img alt="Pizzeria Terra logo" class="logo" src="data:image/png;base64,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"/>
 <div class="hiddenMeta">
-<span contenteditable="true" id="dateRange">9.3. – 11.3. 2026</span>
+<span contenteditable="true" id="dateRange">21.12. – 25.12. 2026</span>
 <p class="pay" contenteditable="true">restaurant &amp; coffee</p>
 </div>
 </header>
 <main class="content">
-<section class="day">
-<table class="menu terra-menu">
-<tbody>
-<tr class="dayHead"><td class="label dayName editable">Pondělí</td><td class="text"><span class="dayDate editable" data-day-offset="0">9.3.2026</span></td><td class="price">Cena</td></tr>
-<tr class="soup"><td class="label editable">Polévka</td><td class="text editable">Frankfurtská polévka</td><td class="price editable">49,-Kč</td></tr>
-<tr class="item"><td class="label editable">Hlavní jídlo 1</td><td class="text editable">Pečené kuřecí stehno, dušená rýže 159,-Kč Hamburger se smaženým sýrem, hranolkami a naší tatarskou omáčkou</td><td class="price editable">159,-Kč</td></tr>
-<tr class="item"><td class="label editable">Hlavní jídlo 2</td><td class="text editable">Zapečené chalupářské těstoviny, ster. okurky 149,-Kč Plněná pašerákova kapsa s bramborovou kaší a jemným sosem</td><td class="price editable">159,-Kč</td></tr>
-<tr class="item"><td class="label editable">Hlavní jídlo 3</td><td class="text editable">Italské těstoviny Tarhoně s ragú z mletého masa a sýrem 159,-Kč Kuřecí nudličky ,,Terezka,, pečené brambory nebo dušená rýže</td><td class="price editable">159,-Kč</td></tr>
-<tr class="item"><td class="label editable">Hlavní jídlo 4</td><td class="text editable">Smažený sýr nebo hermelín, hranolky, tatarka</td><td class="price editable">159,-Kč</td></tr>
-<tr class="item"><td class="label editable">Hlavní jídlo 5</td><td class="text editable">Smažený kuřecí nebo vepřový řízek, hranolky, tatarka</td><td class="price editable">159,-Kč</td></tr>
-<tr class="pizza"><td class="label editable">Pizza</td><td class="text editable">Dle jídelního lístku</td><td class="price editable">169,-Kč</td></tr>
-</tbody>
-</table>
-</section>
-<section class="day">
-<table class="menu terra-menu">
-<tbody>
-<tr class="dayHead"><td class="label dayName editable">Úterý</td><td class="text"><span class="dayDate editable" data-day-offset="1">10.3.2026</span></td><td class="price">Cena</td></tr>
-<tr class="soup"><td class="label editable">Polévka</td><td class="text editable">Zeleninová jarní polévka</td><td class="price editable">49,-Kč</td></tr>
-<tr class="item"><td class="label editable">Hlavní jídlo 1</td><td class="text editable">Fit jídlo: Luštěninové rizoto s kuřecím masíčkem, zeleninovým salátem a jogurtovým dipem</td><td class="price editable">159,-Kč</td></tr>
-<tr class="item"><td class="label editable">Hlavní jídlo 2</td><td class="text editable">Mletý kebab šiš s pečenými brambory s cibulkou, nivový dip, salátek</td><td class="price editable">159,-Kč</td></tr>
-<tr class="item"><td class="label editable">Hlavní jídlo 3</td><td class="text editable">Italské těstoviny s malými makrelkami na bílém víně s bazalkovou omáčkou a parmezánem</td><td class="price editable">169,-Kč</td></tr>
-<tr class="item"><td class="label editable">Hlavní jídlo 4</td><td class="text editable">Smažený kuřecí nebo vepřový řízek, hranolky, tatarka</td><td class="price editable">159,-Kč</td></tr>
-<tr class="item"><td class="label editable">Hlavní jídlo 5</td><td class="text editable">Smažený sýr nebo hermelín, hranolky, tatarka</td><td class="price editable">159,-Kč</td></tr>
-<tr class="pizza"><td class="label editable">Pizza</td><td class="text editable">Dle jídelního lístku</td><td class="price editable">169,-Kč</td></tr>
-</tbody>
-</table>
-</section>
-<section class="day">
-<table class="menu terra-menu">
-<tbody>
-<tr class="dayHead"><td class="label dayName editable">Středa</td><td class="text"><span class="dayDate editable" data-day-offset="2">11.3.2026</span></td><td class="price">Cena</td></tr>
-<tr class="soup"><td class="label editable">Polévka</td><td class="text editable">Hovězí vývar s játrovými knedlíčky</td><td class="price editable">49,-Kč</td></tr>
-<tr class="item"><td class="label editable">Hlavní jídlo 1</td><td class="text editable">Hovězí maso v koprové omáčce s kynutým knedlíkem</td><td class="price editable">159,-Kč</td></tr>
-<tr class="item"><td class="label editable">Hlavní jídlo 2</td><td class="text editable">Italské risotto s filírovanou vepřovou panenkou v parmezánové omáčce, sýr</td><td class="price editable">159,-Kč</td></tr>
-<tr class="item"><td class="label editable">Hlavní jídlo 3</td><td class="text editable">Cizrnová kaše s uzeným masem, vařené vejce, kyselá okurka, naše bagetka</td><td class="price editable">159,-Kč</td></tr>
-<tr class="item"><td class="label editable">Hlavní jídlo 4</td><td class="text editable">Smažený sýr nebo hermelín, hranolky, tatarka</td><td class="price editable">159,-Kč</td></tr>
-<tr class="item"><td class="label editable">Hlavní jídlo 5</td><td class="text editable">Smažený kuřecí nebo vepřový řízek, hranolky, tatarka</td><td class="price editable">159,-Kč</td></tr>
-<tr class="pizza"><td class="label editable">Pizza</td><td class="text editable">Dle jídelního lístku</td><td class="price editable">169,-Kč</td></tr>
-</tbody>
-</table>
-</section>
+<section class="day"><table class="menu terra-menu"><tbody><tr class="dayHead"><td class="label dayName editable">Pondělí</td><td class="text"><span class="dayDate editable" data-day-offset="0">21.12.2026</span></td><td class="price">Cena</td></tr><tr class="soup"><td class="label editable">Polévka</td><td class="text editable">Gulášová</td><td class="price editable">49,-Kč</td></tr><tr class="item"><td class="label editable">Hlavní jídlo 1</td><td class="text editable">Kuřecí nudličky po Bulharsku s pečenými bramboráčky</td><td class="price editable">159,-Kč</td></tr><tr class="item"><td class="label editable">Hlavní jídlo 2</td><td class="text editable">Vepřové kostky s fazolovými lusky a pečenými brambory</td><td class="price editable">159,-Kč</td></tr><tr class="item"><td class="label editable">Hlavní jídlo 3</td><td class="text editable">Bramborové noky s kuřecím masíčkem, listovým špenátem a smetanovou omáčkou</td><td class="price editable">159,-Kč</td></tr><tr class="item"><td class="label editable">Hlavní jídlo 4</td><td class="text editable">Hamburger se smaženým sýrem nebo hermelínem, hranolky, tatarka</td><td class="price editable">159,-Kč</td></tr><tr class="item"><td class="label editable">Hlavní jídlo 4</td><td class="text editable">Smažený sýr nebo hermelín, hranolky, tatarka</td><td class="price editable">159,-Kč</td></tr><tr class="item"><td class="label editable">Hlavní jídlo 5</td><td class="text editable">Krůtí medailonky na houbách s pečenými brambory</td><td class="price editable">159,-Kč</td></tr><tr class="item"><td class="label editable">Hlavní jídlo 5</td><td class="text editable">Smažený kuřecí nebo vepřový řízek, hranolky, tatarka</td><td class="price editable">159,-Kč</td></tr><tr class="pizza"><td class="label editable">Pizza</td><td class="text editable">Dle jídelního lístku</td><td class="price editable">169,-Kč</td></tr></tbody></table></section>
+<section class="day"><table class="menu terra-menu"><tbody><tr class="dayHead"><td class="label dayName editable">Úterý</td><td class="text"><span class="dayDate editable" data-day-offset="1">22.12.2026</span></td><td class="price">Cena</td></tr><tr class="soup"><td class="label editable">Polévka</td><td class="text editable">Šumavská cibulačka s bramborem a vejci</td><td class="price editable">49,-Kč</td></tr><tr class="item"><td class="label editable">Hlavní jídlo 1</td><td class="text editable">Vídeňská roštěná s dušenou rýží</td><td class="price editable">179,-Kč</td></tr><tr class="item"><td class="label editable">Hlavní jídlo 2</td><td class="text editable">Pečený losos na rozmarýnu podávaný s grilovanou zeleninou</td><td class="price editable">169,-Kč</td></tr><tr class="item"><td class="label editable">Hlavní jídlo 3</td><td class="text editable">Masové karbanátky v hříbkové omáčce s pečenými brambory</td><td class="price editable">159,-Kč</td></tr><tr class="item"><td class="label editable">Hlavní jídlo 4</td><td class="text editable">Zapečené francouzské brambory, kyselá okurka</td><td class="price editable">159,-Kč</td></tr><tr class="item"><td class="label editable">Hlavní jídlo 4</td><td class="text editable">Smažený kuřecí nebo vepřový řízek, hranolky, tatarka</td><td class="price editable">159,-Kč</td></tr><tr class="item"><td class="label editable">Hlavní jídlo 5</td><td class="text editable">Smažený sýr nebo hermelín, hranolky, tatarka</td><td class="price editable">159,-Kč</td></tr><tr class="pizza"><td class="label editable">Pizza</td><td class="text editable">Dle jídelního lístku</td><td class="price editable">169,-Kč</td></tr></tbody></table></section>
+<section class="day"><table class="menu terra-menu"><tbody><tr class="dayHead"><td class="label dayName editable">Středa</td><td class="text"><span class="dayDate editable" data-day-offset="2">23.12.2026</span></td><td class="price">Cena</td></tr><tr class="soup"><td class="label editable">Polévka</td><td class="text editable">Hovězí vývar s játrovými knedlíčky</td><td class="price editable">49,-Kč</td></tr><tr class="item"><td class="label editable">Hlavní jídlo 1</td><td class="text editable">Vánoční bramborový salát s mix řízečků ( kuřecí i vepřový)</td><td class="price editable">159,-Kč</td></tr><tr class="item"><td class="label editable">Hlavní jídlo 2</td><td class="text editable">Italské těstoviny s vepřovou panenkou, pestem, cherry rajčátky a parmezánem</td><td class="price editable">159,-Kč</td></tr><tr class="item"><td class="label editable">Hlavní jídlo 3</td><td class="text editable">Zeleninové bochánky s kuřecím masem, pečené brambory s mrkví, bylinkový dip</td><td class="price editable">159,-Kč</td></tr><tr class="item"><td class="label editable">Hlavní jídlo 4</td><td class="text editable">Smažený sýr nebo hermelín, hranolky, tatarka</td><td class="price editable">159,-Kč</td></tr><tr class="item"><td class="label editable">Hlavní jídlo 5</td><td class="text editable">Smažený kuřecí nebo vepřový řízek, hranolky, tatarka</td><td class="price editable">159,-Kč</td></tr><tr class="pizza"><td class="label editable">Pizza</td><td class="text editable">Dle jídelního lístku</td><td class="price editable">169,-Kč</td></tr></tbody></table></section>
+<section class="day"><table class="menu terra-menu"><tbody><tr class="dayHead"><td class="label dayName editable">Čtvrtek</td><td class="text"><span class="dayDate editable" data-day-offset="3">24.12.2026</span></td><td class="price">Cena</td></tr><tr class="item"><td class="label editable"></td><td class="text editable">Zavřeno Krásné Vánoční svátky přeje Restaurace Terra a její Team ....</td><td class="price editable"></td></tr></tbody></table></section>
+<section class="day"><table class="menu terra-menu"><tbody><tr class="dayHead"><td class="label dayName editable">Pátek</td><td class="text"><span class="dayDate editable" data-day-offset="4">25.12.2026</span></td><td class="price">Cena</td></tr><tr class="pizza"><td class="label editable">Pizza</td><td class="text editable">Dle jídelního lístku</td><td class="price editable">169,-Kč</td></tr></tbody></table></section>
 <div class="foot editable">Nabídka platí v době obědů (11:00-14:00).</div>
 <section class="salads">
 <h2 class="saladsTitle editable">....Saláty....</h2>
@@ -2067,7 +2030,7 @@ Pizza	Dle jídelního lístku	169,-Kč"></textarea>
 <button class="btn" id="btnDoImport" type="button">Naimportovat z textu</button>
 <button class="btn" id="btnCloseImport" type="button">Zavřít</button>
 </div>
-<div style="margin-top:8px; font-size:10.5pt; color:#666;">Pravidla importu: <b>Salát 1</b> se přejmenuje na <b>Hlavní jídlo 5</b>, řádky <b>Salát 2</b> a <b>Salát 3</b> se vymažou a data vybraných dnů se vždy nahradí novými.</div>
+<div style="margin-top:8px; font-size:10.5pt; color:#666;"><label><input type="checkbox" id="shortMenu" checked/> Zkrácená nabídka Terra (Salát 1 jako Hlavní jídlo 5, bez Salátů 2 a 3)</label></div>
 </div>
 </div>
 <script>(function(){
@@ -2139,69 +2102,29 @@ Pizza	Dle jídelního lístku	169,-Kč"></textarea>
     return (d.getDay() + 6) % 7;
   }
 
-  function getImportWeekMonday(headers){
-    if(!headers.length) return null;
-
-    const matching = headers.find(header => mondayOffsetFromDate(header.date) === dayOffsetFromKey(header.dayKey));
-    if(matching){
-      const monday = new Date(matching.date);
-      monday.setDate(matching.date.getDate() - dayOffsetFromKey(matching.dayKey));
-      return monday;
+  function webDates(text){
+    const dates = [];
+    let monday;
+    for(const line of text.split('\n')){
+      const [label,value] = splitLine(line);
+      const key = normalizeDayKey(label);
+      if(!key) continue;
+      const d = parseDotDate(value);
+      if(!d || formatFullDate(d) !== value || mondayOffsetFromDate(d) !== dayOffsetFromKey(key))
+        throw new Error('Datum na webu neodpovídá dni: ' + line);
+      const start = new Date(d);
+      start.setDate(d.getDate() - dayOffsetFromKey(key));
+      if(monday && (+start !== +monday || d <= dates.at(-1)))
+        throw new Error('Data na webu nejsou z jednoho týdne.');
+      monday = start;
+      dates.push(d);
     }
-
-    const monday = new Date(headers[0].date);
-    monday.setDate(headers[0].date.getDate() - mondayOffsetFromDate(headers[0].date));
-    return monday;
-  }
-
-  function normalizeDayDates(days){
-    const order = ['Po','Út','St','Čt','Pá'];
-    const headers = [];
-    for(const dayKey of order){
-      if(!days[dayKey] || !days[dayKey].date) continue;
-      const date = parseDotDate(normalizeImportDate(days[dayKey].date));
-      if(date) headers.push({ dayKey, date });
-    }
-
-    const monday = getImportWeekMonday(headers);
-    if(!monday) return days;
-
-    order.forEach(dayKey => {
-      if(!days[dayKey]) return;
-      const d = new Date(monday);
-      d.setDate(monday.getDate() + dayOffsetFromKey(dayKey));
-      days[dayKey].date = formatFullDate(d);
-    });
-    return days;
-  }
-
-  function normalizeFormattedImportDates(text){
-    const lines = String(text || '').split(/\r?\n/);
-    const headers = [];
-
-    lines.forEach((line, index) => {
-      const cells = splitLine(line).filter(v => v !== '');
-      if(cells.length < 2) return;
-      const dayKey = normalizeDayKey(cells[0]);
-      if(!dayKey) return;
-      const date = parseDotDate(normalizeImportDate(cells[1]));
-      if(date) headers.push({ index, dayKey, date });
-    });
-
-    if(!headers.length) return String(text || '');
-
-    const monday = getImportWeekMonday(headers);
-    if(!monday) return String(text || '');
-
-    headers.forEach(header => {
-      const cells = splitLine(lines[header.index]).filter(v => v !== '');
-      const d = new Date(monday);
-      d.setDate(monday.getDate() + dayOffsetFromKey(header.dayKey));
-      cells[1] = formatFullDate(d);
-      lines[header.index] = cells.join('\t');
-    });
-
-    return lines.join('\n');
+    if(!dates.length) throw new Error('Chybí datum menu.');
+    const today = new Date();
+    today.setHours(0,0,0,0);
+    today.setDate(today.getDate()-mondayOffsetFromDate(today));
+    if(monday < today) throw new Error('Zdroj vrátil starý jídelníček z ' + formatFullDate(monday));
+    return formatFullDate(dates[0]) + ' – ' + formatFullDate(dates.at(-1));
   }
 
   function getSelectedImportDays(){
@@ -2213,7 +2136,7 @@ Pizza	Dle jídelního lístku	169,-Kč"></textarea>
     return line.split(/\s{2,}/).map(v => v.trim());
   }
 
-  function parseImportText(input){
+  function parseImportText(input, shortMenu = document.getElementById("shortMenu").checked){
     const days = {};
     let currentDay = null;
     const lines = String(input || '').split(/\r?\n/);
@@ -2239,11 +2162,13 @@ Pizza	Dle jídelního lístku	169,-Kč"></textarea>
 
       const label = cleanupText(cells[0]);
       const low = label.toLowerCase();
-      const price = normalizePrice(cells[cells.length - 1] || '');
-      const textValue = cleanupText(cells.slice(1, Math.max(1, cells.length - 1)).join(' '));
+      const hasPrice = cells.length >= 3 && /^\d{1,4}\s*(?:,-)?\s*(?:Kč)?$/i.test(cells.at(-1));
+      const price = hasPrice ? normalizePrice(cells.at(-1)) : '';
+      const textValue = cleanupText(cells.slice(1, hasPrice ? -1 : undefined).join(' '));
+      if(!textValue || (cells.length === 2 && /^\d+\s*(?:,-|Kč)\s*(?:Kč)?$/i.test(textValue))) continue;
       let row = null;
 
-      if(low === 'polévka' || low === 'polevka'){
+      if(low === 'info'){ row = { cls:'item', label:'', text:textValue, price:'' }; } else if(low === 'polévka' || low === 'polevka'){
         row = { cls:'soup', label:'Polévka', text:textValue, price };
       } else {
         let m = label.match(/^Hlavní\s+jídlo\s+(\d+)$/i) || label.match(/^Hlavni\s+jidlo\s+(\d+)$/i);
@@ -2253,7 +2178,7 @@ Pizza	Dle jídelního lístku	169,-Kč"></textarea>
           m = label.match(/^Salát\s+(\d+)$/i) || label.match(/^Salat\s+(\d+)$/i);
           if(m){
             const num = parseInt(m[1], 10);
-            if(num === 1){
+            if(!shortMenu){ row = { cls:'item', label:'Salát ' + num, text:textValue, price }; } else if(num === 1){
               row = { cls:'item', label:'Hlavní jídlo 5', text:textValue, price };
             } else {
               row = null;
@@ -2270,9 +2195,9 @@ Pizza	Dle jídelního lístku	169,-Kč"></textarea>
     const selected = new Set(getSelectedImportDays());
     const filtered = {};
     Object.keys(days).forEach(dayKey => {
-      if(selected.has(dayKey)) filtered[dayKey] = days[dayKey];
+      if(selected.has(dayKey) && days[dayKey].rows.length) filtered[dayKey] = days[dayKey];
     });
-    return normalizeDayDates(filtered);
+    return filtered;
   }
 
   function escapeHtml(value){
@@ -2340,6 +2265,8 @@ Pizza	Dle jídelního lístku	169,-Kč"></textarea>
       else content.appendChild(section);
     });
 
+    const salads = content.querySelector('.salads');
+    if(salads) salads.hidden = !document.getElementById('shortMenu').checked;
     syncImportedDateRange();
     return dayKeysToRender.length;
   }
@@ -2365,17 +2292,16 @@ Pizza	Dle jídelního lístku	169,-Kč"></textarea>
     let lastErr = null;
     for(const url of urls){
       try{
-        const res = await fetch(url, { cache:'no-store' });
+        const res = await fetch(url, { cache:'no-store', signal:AbortSignal.timeout(12000) });
         if(!res.ok) throw new Error('HTTP ' + res.status);
-        if(/plzen-pizza\.cz/i.test(url) && !/r\.jina\.ai|allorigins/i.test(url)){
-          const buffer = await res.arrayBuffer();
-          try{
-            return new TextDecoder('windows-1250').decode(buffer);
-          }catch(_){
-            return new TextDecoder('utf-8').decode(buffer);
-          }
-        }
-        return await res.text();
+        const buffer = await res.arrayBuffer();
+        let raw;
+        try{ raw = new TextDecoder('utf-8',{fatal:true}).decode(buffer); }
+        catch(_){ raw = new TextDecoder('windows-1250').decode(buffer); }
+        const formatted = cleanWebMenu(formatWebImportText(raw));
+        if(!formatted) throw new Error('Zdroj neobsahuje jídelníček.');
+        webDates(formatted);
+        return formatted;
       }catch(err){
         lastErr = err;
       }
@@ -2466,7 +2392,7 @@ Pizza	Dle jídelního lístku	169,-Kč"></textarea>
 
   function formatWebImportText(raw){
     const tableText = formatWebTableImportText(raw);
-    if(tableText) return normalizeFormattedImportDates(tableText);
+    if(tableText) return tableText;
 
     let txt = extractBodyText(raw)
       .replace(/\u00a0/g,' ')
@@ -2475,12 +2401,14 @@ Pizza	Dle jídelního lístku	169,-Kč"></textarea>
       .replace(/\n{2,}/g,'\n')
       .trim();
 
+    txt = txt.replace(/^\s*\|.*\|\s*$/gm, line => line.replace(/\|/g,' ').trim())
+      .replace(/\*\*/g,'').replace(/Nabídka platí v době obědů[\s\S]*$/i,'');
     txt = txt.replace(/verze pro tisk\s*\|\s*pdf verze/ig, ' ');
     txt = txt.replace(/Plzeň Web vytvořil[\s\S]*$/i, ' ');
     txt = txt.replace(/\[Zobrazit[^\]]*\]\([^)]+\)/gi, ' ');
     txt = txt.replace(/mailto:[^\s)]+/gi, ' ');
     txt = txt.replace(/https?:\/\/\S+/gi, ' ');
-    txt = txt.replace(/\b(Pondělí|Úterý|Středa|Čtvrtek|Pátek)\b/gi, '\n$1');
+    txt = txt.replace(/(Pondělí|Úterý|Středa|Čtvrtek|Pátek)(?=\s*,?\s*\d{1,2}\.)/gi, '\n$1');
     txt = txt.replace(/\b(Polévka|Hlavní jídlo\s*[1-5]|Hlavni jidlo\s*[1-5]|Salát\s*[1-3]|Salat\s*[1-3])\b/gi, '\n$1');
     txt = txt.replace(/\bPizza\s+(Dle\s+jídelního\s+lístku)\b/gi, '\nPizza $1');
     txt = txt.replace(/\n+/g,'\n').trim();
@@ -2570,7 +2498,42 @@ Pizza	Dle jídelního lístku	169,-Kč"></textarea>
       }
     }
 
-    return normalizeFormattedImportDates(out.join('\n').trim());
+    return out.join('\n').trim();
+  }
+
+  function cleanWebMenu(text){
+    const out = [];
+    let header, rows = [];
+    function flush(){
+      if(!header || !rows.length) return;
+      if(rows.some(r => /^zavřeno\b/i.test(r[1]))){
+        out.push(header, 'Info\t' + rows.filter(r => r[0] !== 'Pizza').map(r => r[1]).join(' '));
+        return;
+      }
+      out.push(header);
+      for(const [label, name, price] of rows){
+        let start = 0;
+        for(const m of name.matchAll(/\b(\d{2,4})\s*,-(?:\s*Kč)?(?=\s|$)/gi)){
+          const part = name.slice(start,m.index).trim();
+          if(part) out.push([label,part,normalizePrice(m[1])].join('\t'));
+          start = m.index + m[0].length;
+        }
+        const rest = name.slice(start).trim();
+        if(rest) out.push([label,rest,price].join('\t'));
+      }
+    }
+    for(const line of text.split('\n')){
+      const [label,name,price] = splitLine(line);
+      if(normalizeDayKey(label)){
+        flush();
+        header = parseDotDate(name) ? line : '';
+        rows = [];
+      }else if(name && /^(Polévka|Hlavní jídlo \d+|Salát \d+|Pizza)$/i.test(label)){
+        rows.push([label,name,price || '']);
+      }
+    }
+    flush();
+    return out.join('\n');
   }
 
   async function loadImportFromWeb(){
@@ -2578,25 +2541,26 @@ Pizza	Dle jídelního lístku	169,-Kč"></textarea>
     const ta = document.getElementById('importText');
     if(!ta) return;
     const old = btn ? btn.textContent : '';
+    const applyButton = document.getElementById('btnDoImport');
+    applyButton.disabled = true;
+    if(ta.value === ta.dataset.lastWeb) ta.value = '';
     if(btn){ btn.disabled = true; btn.textContent = 'Načítám…'; }
     try{
-      const sourceUrl = 'http://plzen-pizza.cz/poledni.php';
-      const urls = [
+      const sourceUrl = 'https://plzen-pizza.cz/poledni.php?refresh=' + Date.now();
+      const formatted = await fetchTextWithFallbacks([
         sourceUrl,
-        'https://r.jina.ai/http://plzen-pizza.cz/poledni.php',
+        'https://r.jina.ai/' + sourceUrl.replace('https:', 'http:'),
         'https://api.allorigins.win/raw?url=' + encodeURIComponent(sourceUrl)
-      ];
-      const raw = await fetchTextWithFallbacks(urls);
-      const formatted = formatWebImportText(raw);
-      if(!formatted){
-        throw new Error('Na stránce se nepodařilo najít menu.');
-      }
+      ]);
+      
       ta.value = formatted;
+      ta.dataset.lastWeb = formatted;
       ta.focus();
-      alert('Menu z webu bylo načteno do importního pole. Teď můžeš kliknout na „Naimportovat z textu“.');
+      alert('Načteno z plzen-pizza.cz: ' + webDates(formatted) + '. Teď můžeš kliknout na „Naimportovat z textu“.');
     }catch(err){
       alert('Načtení z webu se nepodařilo. Zkus ruční vložení textu.\n\nDetail: ' + (err && err.message ? err.message : err));
     }finally{
+      applyButton.disabled = false;
       if(btn){ btn.disabled = false; btn.textContent = old || 'Načíst z webu'; }
     }
   }
@@ -2620,6 +2584,8 @@ Pizza	Dle jídelního lístku	169,-Kč"></textarea>
   }
 
   function bindImportControls(){
+    document.querySelectorAll('[data-bound-import]').forEach(el => delete el.dataset.boundImport);
+    delete document.body.dataset.boundImportEscape;
     const btnImport = document.getElementById('btnImport');
     const btnLoadWebImport = document.getElementById('btnLoadWebImport');
     const btnDoImport = document.getElementById('btnDoImport');
